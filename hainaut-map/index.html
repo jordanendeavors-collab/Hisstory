@@ -119,14 +119,16 @@
   .lk .d{font-family:Calibri,system-ui,sans-serif;font-size:13.5px;color:var(--txs);margin:.1em 0 0}
   .lk .go{margin-left:auto;color:var(--gold);font-size:20px;flex:none}
 
-  footer{padding:7vh 0 9vh;color:var(--txs);font-family:Calibri,system-ui,sans-serif;font-size:13.5px;line-height:1.65}
+  footer{padding:7vh 0 4vh;color:var(--txs);font-family:Calibri,system-ui,sans-serif;font-size:13.5px;line-height:1.65}
   footer .wrap{max-width:760px}
   footer b{color:var(--tx)}
   .home{position:absolute;top:16px;left:16px;z-index:5;font-family:Calibri,system-ui,sans-serif;font-size:13px;
     letter-spacing:.03em;color:var(--txs);text-decoration:none;border:1px solid var(--rule);border-radius:40px;padding:6px 13px;background:var(--cardbg)}
   .home:hover{color:var(--accent);border-color:var(--gold)}
   .hero{position:relative}
-  .sites{border-top:1px solid var(--rule);padding:6vh 0 2vh}
+  .sites{border-top:1px solid var(--rule);padding:6vh 0 9vh;background:var(--cardbg)}
+  .sites .site{background:var(--bg)}
+  .gh{font-family:Calibri,system-ui,sans-serif;text-transform:uppercase;letter-spacing:.2em;font-size:12px;font-weight:700;color:var(--gold);margin:1.8em 0 .8em}
   .sites h2.display{margin-bottom:.3em}
   .sites .intro{color:var(--txs);font-size:16px;margin-bottom:1.4em}
   .grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
@@ -286,27 +288,6 @@
   </div>
 </section>
 
-<section class="sites" aria-label="More from the same workshop">
-  <div class="wrap">
-    <div class="eyebrow"><span class="mk">✦</span>More from the same workshop</div>
-    <h2 class="display">Like digging into things? There’s more.</h2>
-    <p class="intro">The same family that built this page builds these. All free to open, most work offline once loaded.</p>
-    <div class="grid">
-      <a class="site" href="https://jordanhisstory.com/" target="_blank" rel="noopener"><div class="k">Family history</div><p class="t">Jordan HiSStory</p><p class="d">One Bible, eight generations, written in since 1858.</p><div class="u">jordanhisstory.com →</div></a>
-      <a class="site" href="https://hungrynomad.app/" target="_blank" rel="noopener"><div class="k">Travel</div><p class="t">Hungry Nomad</p><p class="d">Destination discovery and trip planning across 300+ places.</p><div class="u">hungrynomad.app →</div></a>
-      <a class="site" href="https://globalnomad.app/" target="_blank" rel="noopener"><div class="k">Shirts from your trips</div><p class="t">Chameleon Studios</p><p class="d">Wear where you’ve been: your photos on shirts, mugs and calendars.</p><div class="u">globalnomad.app →</div></a>
-      <a class="site" href="https://chameleonstudios.app/" target="_blank" rel="noopener"><div class="k">Draw</div><p class="t">Chameleon Generator</p><p class="d">Sketch something simple and get it back in six art styles.</p><div class="u">chameleonstudios.app →</div></a>
-      <a class="site" href="https://4in7hld8hum.com/millennium.html" target="_blank" rel="noopener"><div class="k">Math you can hear</div><p class="t">The Millennium Problems, by Ear</p><p class="d">The seven $1M math problems, drawn and turned into sound.</p><div class="u">4in7hld8hum.com/millennium →</div></a>
-      <a class="site" href="https://4in7hld8hum.com/" target="_blank" rel="noopener"><div class="k">Breathe</div><p class="t">4·7·8 Breath</p><p class="d">A timed breath and hum for calm, focus and sleep.</p><div class="u">4in7hld8hum.com →</div></a>
-      <a class="site" href="https://mathbeatsstudio.com/" target="_blank" rel="noopener"><div class="k">Make music from math</div><p class="t">Math Beats Studio</p><p class="d">Type a real equation, hear it as music and see it as light.</p><div class="u">mathbeatsstudio.com →</div></a>
-      <a class="site" href="https://soundquest.dev/" target="_blank" rel="noopener"><div class="k">Kids</div><p class="t">Quazart’s Quest</p><p class="d">A grade 3–4 math and science game with stars and badges.</p><div class="u">soundquest.dev →</div></a>
-      <a class="site" href="https://danddee.coach/" target="_blank" rel="noopener"><div class="k">Languages</div><p class="t">Word Passport</p><p class="d">Learn words in 11 languages, French included, and earn stamps.</p><div class="u">danddee.coach →</div></a>
-      <a class="site" href="https://4dprintmaker.com/" target="_blank" rel="noopener"><div class="k">Build</div><p class="t">Handy DanDDee Build Site</p><p class="d">Design 3D-printable parts, comics, skits and parade floats.</p><div class="u">4dprintmaker.com →</div></a>
-      <a class="site" href="https://azgilbertwatch.com/" target="_blank" rel="noopener"><div class="k">Local</div><p class="t">GilbertWatch</p><p class="d">Live weather, alerts and local conditions for Gilbert, Arizona.</p><div class="u">azgilbertwatch.com →</div></a>
-    </div>
-  </div>
-</section>
-
 <footer>
   <div class="wrap">
     <div class="eyebrow"><span class="mk">✦</span>About this page</div>
@@ -317,6 +298,43 @@
     <p>Built as a single page: no tracking, nothing loaded from anywhere else, and it keeps working offline. Share it freely. Part of <a href="https://jordanhisstory.com/">Jordan HiSStory</a>.</p>
   </div>
 </footer>
+
+<section class="sites" aria-label="More from the same workshop">
+  <div class="wrap">
+    <div class="eyebrow"><span class="mk">✦</span>More from the same workshop</div>
+    <h2 class="display">Like digging into things? There’s more.</h2>
+    <p class="intro">The same family that built this page builds these. All free to open, most work offline once loaded.</p>
+    <h3 class="gh">Sound, waves &amp; math</h3>
+    <div class="grid">
+      <a class="site" href="https://4in7hld8hum.com/" target="_blank" rel="noopener"><p class="t">The Humming of God</p><p class="d">Breath, hum and sound: the home of the 4·7·8 practice and its tools.</p><div class="u">4in7hld8hum.com →</div></a>
+      <a class="site" href="https://4in7hld8hum.com/wave-family.html" target="_blank" rel="noopener"><p class="t">The Wave Family</p><p class="d">How the heat, wave and Schrödinger equations and Chladni patterns share one root.</p><div class="u">4in7hld8hum.com/wave-family →</div></a>
+      <a class="site" href="https://4in7hld8hum.com/stars.html" target="_blank" rel="noopener"><p class="t">Constellation Sound Lab</p><p class="d">Hear the stars’ own vibrations and watch the sky shift over millennia.</p><div class="u">4in7hld8hum.com/stars →</div></a>
+      <a class="site" href="https://4in7hld8hum.com/gems.html" target="_blank" rel="noopener"><p class="t">Gemstone Studio</p><p class="d">Turn gem colours into notes and grow a crystal while it plays.</p><div class="u">4in7hld8hum.com/gems →</div></a>
+      <a class="site" href="https://4in7hld8hum.com/millennium.html" target="_blank" rel="noopener"><p class="t">The Millennium Problems, by Ear</p><p class="d">The seven $1M math problems, drawn and turned into sound.</p><div class="u">4in7hld8hum.com/millennium →</div></a>
+      <a class="site" href="https://mathbeatsstudio.com/" target="_blank" rel="noopener"><p class="t">Math Beats Studio</p><p class="d">Type a real equation, hear it as music and see it as light.</p><div class="u">mathbeatsstudio.com →</div></a>
+      <a class="site" href="https://mathbeatsstudio.com/waves.html" target="_blank" rel="noopener"><p class="t">Waves: Crest and Trough</p><p class="d">A short offline lesson on crests, troughs, frequency and octaves.</p><div class="u">mathbeatsstudio.com/waves →</div></a>
+      <a class="site" href="https://mathbeatsstudio.com/brain.html" target="_blank" rel="noopener"><p class="t">Brain Music Maker</p><p class="d">Play piano, beats and radio signals and watch the brain light up.</p><div class="u">mathbeatsstudio.com/brain →</div></a>
+      <a class="site" href="https://mathbeatsstudio.com/word-songs.html#sentences" target="_blank" rel="noopener"><p class="t">Word Songs</p><p class="d">Turn a sentence into a song, word by word.</p><div class="u">mathbeatsstudio.com/word-songs →</div></a>
+    </div>
+    <h3 class="gh">For kids and curious minds</h3>
+    <div class="grid">
+      <a class="site" href="https://soundquest.dev/" target="_blank" rel="noopener"><p class="t">Sound Wave Quest</p><p class="d">A grade 3–4 math and science game with stars and badges.</p><div class="u">soundquest.dev →</div></a>
+      <a class="site" href="https://www.soundquest.dev/frequencyexplorer.html" target="_blank" rel="noopener"><p class="t">Frequency Explorer</p><p class="d">Play tones, slide the Hertz and guess the mystery pitch.</p><div class="u">soundquest.dev/frequencyexplorer →</div></a>
+      <a class="site" href="https://www.soundquest.dev/wavewords.html" target="_blank" rel="noopener"><p class="t">Wave Words</p><p class="d">Signal, frequency and energy mad libs.</p><div class="u">soundquest.dev/wavewords →</div></a>
+      <a class="site" href="https://danddee.coach/" target="_blank" rel="noopener"><p class="t">Word Passport</p><p class="d">Learn words in 11 languages, French included, and earn stamps.</p><div class="u">danddee.coach →</div></a>
+      <a class="site" href="https://4dprintmaker.com/" target="_blank" rel="noopener"><p class="t">Handy DanDDee Build Site</p><p class="d">Design 3D-printable parts, comics, skits and parade floats.</p><div class="u">4dprintmaker.com →</div></a>
+    </div>
+    <h3 class="gh">Family, travel &amp; home</h3>
+    <div class="grid">
+      <a class="site" href="https://jordanhisstory.com/" target="_blank" rel="noopener"><p class="t">Jordan HiSStory</p><p class="d">One Bible, eight generations, written in since 1858.</p><div class="u">jordanhisstory.com →</div></a>
+      <a class="site" href="https://hungrynomad.app/" target="_blank" rel="noopener"><p class="t">Hungry Nomad</p><p class="d">Destination discovery and trip planning across 300+ places.</p><div class="u">hungrynomad.app →</div></a>
+      <a class="site" href="https://globalnomad.app/" target="_blank" rel="noopener"><p class="t">Chameleon Studios</p><p class="d">Wear where you’ve been: your photos on shirts, mugs and calendars.</p><div class="u">globalnomad.app →</div></a>
+      <a class="site" href="https://chameleonstudios.app/" target="_blank" rel="noopener"><p class="t">Chameleon Generator</p><p class="d">Sketch something simple and get it back in six art styles.</p><div class="u">chameleonstudios.app →</div></a>
+      <a class="site" href="https://azgilbertwatch.com/" target="_blank" rel="noopener"><p class="t">GilbertWatch</p><p class="d">Live weather, alerts and local conditions for Gilbert, Arizona.</p><div class="u">azgilbertwatch.com →</div></a>
+    </div>
+  </div>
+</section>
+
 
 <script>
 (function(){
